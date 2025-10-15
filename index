@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025年最新AIツール一覧：特徴・活用方法・利用経験チェックリスト</title>
+    <style>
+        body {
+            box-sizing: border-box;
+            font-family: 'Hiragino Sans', 'Yu Gothic', 'Meiryo', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            min-height: 100%;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.2em;
+            font-weight: 700;
+        }
+
+        .header p {
+            margin: 15px 0 0 0;
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .category {
+            margin-bottom: 50px;
+        }
+
+        .category-title {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            color: #333;
+            padding: 20px 30px;
+            margin: 0 0 20px 0;
+            border-radius: 15px;
+            font-size: 1.4em;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+        }
+
+        .category-icon {
+            font-size: 1.5em;
+            margin-right: 15px;
+        }
+
+        .tool-grid {
+            display: grid;
+            gap: 20px;
+        }
+
+        .tool-card {
+            background: #f8f9ff;
+            border: 2px solid #e1e8ff;
+            border-radius: 15px;
+            padding: 25px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            border-color: #4facfe;
+        }
+
+        .tool-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 15px;
+        }
+
+        .tool-name {
+            font-size: 1.3em;
+            font-weight: 700;
+            color: #2d3748;
+            margin: 0;
+        }
+
+        .tool-company {
+            font-size: 0.9em;
+            color: #718096;
+            margin: 5px 0 0 0;
+        }
+
+        .experience-checkbox {
+            position: relative;
+        }
+
+        .checkbox-input {
+            width: 24px;
+            height: 24px;
+            cursor: pointer;
+            accent-color: #4facfe;
+        }
+
+        .tool-features {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border-left: 4px solid #4facfe;
+        }
+
+        .tool-features h4 {
+            margin: 0 0 8px 0;
+            color: #2d3748;
+            font-size: 1em;
+        }
+
+        .tool-features p {
+            margin: 0;
+            color: #4a5568;
+            font-size: 0.95em;
+        }
+
+        .tool-usage {
+            background: #e6fffa;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #38b2ac;
+        }
+
+        .tool-usage h4 {
+            margin: 0 0 8px 0;
+            color: #2d3748;
+            font-size: 1em;
+        }
+
+        .tool-usage p {
+            margin: 0;
+            color: #4a5568;
+            font-size: 0.95em;
+        }
+
+        .stats {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .stats h3 {
+            margin: 0 0 20px 0;
+            color: #2d3748;
+            font-size: 1.4em;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .stat-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: 700;
+            color: #4facfe;
+            margin: 0;
+        }
+
+        .stat-label {
+            color: #718096;
+            margin: 5px 0 0 0;
+            font-size: 0.9em;
+        }
+
+        .planning-section {
+            background: #fff5f5;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 40px 0;
+            border: 2px solid #fed7d7;
+        }
+
+        .planning-title {
+            color: #c53030;
+            font-size: 1.3em;
+            font-weight: 700;
+            margin: 0 0 20px 0;
+            display: flex;
+            align-items: center;
+        }
+
+        .planning-grid {
+            display: grid;
+            gap: 15px;
+        }
+
+        .planning-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #c53030;
+        }
+
+        .reset-button {
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin: 20px 0;
+        }
+
+        .reset-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(255,107,107,0.3);
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+            
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .tool-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .experience-checkbox {
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 2025年最新AIツール一覧</h1>
+            <p>特徴・活用方法・利用経験チェックリスト</p>
+        </div>
+
+        <div class="content">
+            <div class="stats">
+                <h3>📊 利用状況統計</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number" id="totalChecked">0</div>
+                        <div class="stat-label">利用済みツール</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" id="totalTools">19</div>
+                        <div class="stat-label">総ツール数</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" id="completionRate">0%</div>
+                        <div class="stat-label">利用率</div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="reset-button" onclick="resetAllCheckboxes()">🔄 すべてのチェックをリセット</button>
+
+            <!-- コーディング支援AIツール -->
+            <div class="category">
+                <h2 class="category-title">
+                    <span class="category-icon">💻</span>
+                    コーディング支援AIツール
+                </h2>
+                <div class="tool-grid">
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">GitHub Copilot</h3>
+                                <p class="tool-company">OpenAI + Microsoft</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>定番AIペアプログラマー。複数言語対応、IDE統合。コード補完、コードの説明に強力。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>日々のコーディング作業の効率化、簡単なコード生成、既存コードの理解促進。</p>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">Gemini Code Assist</h3>
+                                <p class="tool-company">Google</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>次世代Geminiモデル搭載。利用上限が非常に高い（実質使い放題）。VS Code/JetBrains対応。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>大量のコード作成・レビュー、大規模プロジェクトでの補助、多様な開発環境での利用。</p>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">Amazon Q Developer</h3>
+                                <p class="tool-company">AWS</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>AWSサービス連携に特化。大規模・複雑なコードにも対応。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>AWS環境での開発、エンタープライズレベルの複雑なシステム構築・メンテナンス。</p>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">TabNine</h3>
+                                <p class="tool-company">TabNine</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>文脈理解型のコード補完。多言語対応。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>タイピング量の削減、予測精度の高いコード補完による開発速度向上。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 画像生成AIツール -->
+            <div class="category">
+                <h2 class="category-title">
+                    <span class="category-icon">🎨</span>
+                    画像生成AIツール
+                </h2>
+                <div class="tool-grid">
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">Adobe Firefly</h3>
+                                <p class="tool-company">Adobe</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>ビジネス利用に最適化。Photoshop/Express連携で加工・カスタムに強い。商用利用も安心。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>企業のマーケティング素材、プロフェッショナルなデザイン作業、既存デザインの加工。</p>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">Midjourney</h3>
+                                <p class="tool-company">Midjourney</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>芸術的、高品質な画像生成に強み。コミュニティ人気が高い。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>クリエイティブな作品制作、コンセプトアート、個人の趣味・アート作品制作。</p>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">MyEdit</h3>
+                                <p class="tool-company">CyberLink</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>無料で手軽に使えるブラウザ型ツール。操作が簡単。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>手軽なSNS画像作成、AIアートの体験、簡単な画像編集。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 動画生成AIツール -->
+            <div class="category">
+                <h2 class="category-title">
+                    <span class="category-icon">🎬</span>
+                    動画生成AIツール
+                </h2>
+                <div class="tool-grid">
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">Sora</h3>
+                                <p class="tool-company">OpenAI</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>テキストから高品質な動画を作成。初心者からプロまで対応可能なクオリティ。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>映画・CM素材のプロトタイピング、教育コンテンツ、高クオリティな映像制作。</p>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">Filmora AI動画生成</h3>
+                                <p class="tool-company">Wondershare</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>操作性が高く、手軽に動画編集・生成が可能。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>SNS向け短尺動画、YouTube動画の編集、簡単なマニュアル動画作成。</p>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">YouCam画像編集ツール</h3>
+                                <p class="tool-company">CyberLink</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>画像からの動画生成に強み。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>静止画から動きのある動画を生成、短いアニメーションやGIF作成。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 汎用チャットボット -->
+            <div class="category">
+                <h2 class="category-title">
+                    <span class="category-icon">💬</span>
+                    汎用チャットボット
+                </h2>
+                <div class="tool-grid">
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">ChatGPT</h3>
+                                <p class="tool-company">OpenAI</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>汎用性が非常に高く、会話、文章作成、コード生成など幅広く対応。ユーザー数が多い。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>日常の疑問解消、アイデア出し、ブログ記事作成、簡単な翻訳・要約。</p>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">Gemini</h3>
+                                <p class="tool-company">Google</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>マルチモーダル対応、Google検索連携でリアルタイム情報に強い。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>最新情報の調査、Google Workspaceと連携した業務効率化、多言語でのコミュニケーション。</p>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">Claude</h3>
+                                <p class="tool-company">Anthropic</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>安全性・倫理性を重視。論理的、長文処理、深い思考に優れる。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>企業の業務利用、契約書やレポートの確認、複雑な論理的思考が必要な計画立案。</p>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">Grok</h3>
+                                <p class="tool-company">xAI</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>X（旧Twitter）連携で最新トレンドの理解に優れる。ユーモアや個性的な回答。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>SNSトレンドの把握、カジュアルな雑談、ブレインストーミング、エンタメ性の高い対話。</p>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">Copilot</h3>
+                                <p class="tool-company">Microsoft</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>Office製品連携に特化。プログラミング補助も。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>Word/Excel/PowerPointを使った業務文書作成、データ分析支援、簡単なコード生成。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 特化型AI -->
+            <div class="category">
+                <h2 class="category-title">
+                    <span class="category-icon">🎯</span>
+                    特化型AI
+                </h2>
+                <div class="tool-grid">
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">Notion AI</h3>
+                                <p class="tool-company">Notion</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>ドキュメント作成、情報整理、プロジェクト管理に特化。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>Notionユーザーの情報整理、議事録の要約、プロジェクトタスクの自動生成。</p>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">Canva AI</h3>
+                                <p class="tool-company">Canva</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>デザイン作成や画像生成に強い。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>SNS投稿画像、マーケティング資料のデザイン、視覚的なコンテンツ制作。</p>
+                        </div>
+                    </div>
+
+                    <div class="tool-card">
+                        <div class="tool-header">
+                            <div>
+                                <h3 class="tool-name">PKSHA Chatbot</h3>
+                                <p class="tool-company">PKSHA Technology</p>
+                            </div>
+                            <div class="experience-checkbox">
+                                <input type="checkbox" class="checkbox-input" onchange="updateStats()">
+                            </div>
+                        </div>
+                        <div class="tool-features">
+                            <h4>🎯 特徴・強み</h4>
+                            <p>日本語に特化した高精度AIチャットボット。</p>
+                        </div>
+                        <div class="tool-usage">
+                            <h4>🚀 最適な活用方法</h4>
+                            <p>24時間対応のカスタマーサポート、企業のFAQ自動化、社内問い合わせ対応。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 計画・構想検討AI -->
+            <div class="planning-section">
+                <h3 class="planning-title">
+                    🧠 計画・構想の検討に強いAI
+                </h3>
+                <p style="margin-bottom: 20px; color: #4a5568;">計画や構想を練る際には、ツールの特性に応じて使い分けることが推奨されています。</p>
+                
+                <div class="planning-grid">
+                    <div class="planning-card">
+                        <div class="tool-features">
+                            <h4>🎯 Claude（計画・構想特化）</h4>
+                            <p><strong>特徴：</strong>論理的思考、深い洞察力に優れ、堅実性がある。</p>
+                            <p><strong>適用：</strong>長期戦略の立案、複雑な問題の論理的分析、堅実な計画書の作成。</p>
+                        </div>
+                    </div>
+
+                    <div class="planning-card">
+                        <div class="tool-features">
+                            <h4>🎯 Grok（計画・構想特化）</h4>
+                            <p><strong>特徴：</strong>SNS的な軽い相談や雑談、最新トレンドの取り込み。</p>
+                            <p><strong>適用：</strong>新しいアイデアのブレインストーミング、市場の反応を予測するカジュアルな議論。</p>
+                        </div>
+                    </div>
+
+                    <div class="planning-card">
+                        <div class="tool-features">
+                            <h4>🎯 Gemini（計画・構想特化）</h4>
+                            <p><strong>特徴：</strong>広範な情報収集力、リアルタイム検索力。</p>
+                            <p><strong>適用：</strong>最新情報に基づいた計画の修正、多角的な情報収集が必要な初期段階の構想。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function updateStats() {
+            const checkboxes = document.querySelectorAll('.checkbox-input');
+            const totalTools = checkboxes.length;
+            const checkedTools = document.querySelectorAll('.checkbox-input:checked').length;
+            const completionRate = Math.round((checkedTools / totalTools) * 100);
+
+            document.getElementById('totalChecked').textContent = checkedTools;
+            document.getElementById('totalTools').textContent = totalTools;
+            document.getElementById('completionRate').textContent = completionRate + '%';
+
+            // ローカルストレージに保存
+            const checkedStates = Array.from(checkboxes).map(cb => cb.checked);
+            localStorage.setItem('aiToolsChecked', JSON.stringify(checkedStates));
+        }
+
+        function resetAllCheckboxes() {
+            const checkboxes = document.querySelectorAll('.checkbox-input');
+            checkboxes.forEach(checkbox => {
+                checkbox.checked = false;
+            });
+            updateStats();
+            localStorage.removeItem('aiToolsChecked');
+        }
+
+        // ページ読み込み時にローカルストレージから復元
+        window.addEventListener('load', function() {
+            const savedStates = localStorage.getItem('aiToolsChecked');
+            if (savedStates) {
+                const states = JSON.parse(savedStates);
+                const checkboxes = document.querySelectorAll('.checkbox-input');
+                states.forEach((state, index) => {
+                    if (checkboxes[index]) {
+                        checkboxes[index].checked = state;
+                    }
+                });
+            }
+            updateStats();
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98ecb810516ee38a',t:'MTc2MDUwNDA3Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
